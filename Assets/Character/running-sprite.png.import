@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cb7kb62jkcnqk"
-path="res://.godot/imported/running.png-974eaa28c6a99d1b8457bbbd183f5f1e.ctex"
+uid="uid://540s3x7yxm03"
+path="res://.godot/imported/running-sprite.png-dfab89deefb8bbae677b9a95fba80516.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Character/running.png"
-dest_files=["res://.godot/imported/running.png-974eaa28c6a99d1b8457bbbd183f5f1e.ctex"]
+source_file="res://Assets/Character/running-sprite.png"
+dest_files=["res://.godot/imported/running-sprite.png-dfab89deefb8bbae677b9a95fba80516.ctex"]
 
 [params]
 
