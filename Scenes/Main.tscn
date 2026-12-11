@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://btv22baclgi46"]
 
-[ext_resource type="PackedScene" uid="uid://b7i55htdl8ufw" path="res://Scenes/background.tscn" id="1_r150o"]
+[ext_resource type="PackedScene" uid="uid://b7i55htdl8ufw" path="res://Scenes/Background.tscn" id="1_r150o"]
 [ext_resource type="PackedScene" uid="uid://buk78pamkry6y" path="res://Scenes/ground.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://fbcuxou8bjx5" path="res://Scenes/player.tscn" id="3_8gbba"]
 
