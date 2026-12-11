@@ -11,10 +11,13 @@ config_version=5
 [application]
 
 config/name="Pinguço"
+run/main_scene="uid://btv22baclgi46"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [display]
 
+window/size/viewport_width=640
+window/size/viewport_height=360
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

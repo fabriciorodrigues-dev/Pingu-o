@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://b7i55htdl8ufw"]
+
+[ext_resource type="Texture2D" uid="uid://c2h0t6df76eyn" path="res://Assets/Background/Sky.png" id="1_lf6h2"]
+[ext_resource type="Texture2D" uid="uid://dl6x2qovtiug5" path="res://Assets/Background/BackgroundLayer_2.png" id="2_laxsj"]
+[ext_resource type="Texture2D" uid="uid://c26hfh1tkqvsr" path="res://Assets/Background/BackgroundLayer_1.png" id="3_etw40"]
+
+[node name="Node2D" type="Node2D" unique_id=1324586899]
+
+[node name="Sky" type="Sprite2D" parent="." unique_id=338303884]
+texture_filter = 1
+texture = ExtResource("1_lf6h2")
+centered = false
+
+[node name="MountainsLayer1" type="Parallax2D" parent="." unique_id=1228512879]
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(-100, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="MountainsLayer1" unique_id=754255822]
+texture_filter = 1
+texture = ExtResource("2_laxsj")
+centered = false
+
+[node name="MounstainsLayer2" type="Parallax2D" parent="." unique_id=778262623]
+repeat_size = Vector2(640, 0)
+autoscroll = Vector2(-150, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="MounstainsLayer2" unique_id=1283547840]
+texture_filter = 1
+texture = ExtResource("3_etw40")
+centered = false

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://btv22baclgi46"]
+
+[ext_resource type="PackedScene" uid="uid://b7i55htdl8ufw" path="res://Scenes/Background.tscn" id="1_r150o"]
+
+[node name="Main" type="Node" unique_id=1998197760]
+
+[node name="Node2D" parent="." unique_id=1324586899 instance=ExtResource("1_r150o")]
