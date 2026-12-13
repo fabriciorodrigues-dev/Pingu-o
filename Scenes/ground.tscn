@@ -3,19 +3,19 @@
 [ext_resource type="Texture2D" uid="uid://b18y23cl2wiu4" path="res://Assets/Background/Floor.png" id="1_688p1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6c05y"]
-size = Vector2(640.5, 86)
+size = Vector2(640, 78)
 
-[node name="Ground" type="Node2D" unique_id=1825468230]
+[node name="ground" type="StaticBody2D" unique_id=292555449]
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=942218469]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1608485074]
 repeat_size = Vector2(640, 0)
 autoscroll = Vector2(-200, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1425757543]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1741468963]
 texture_filter = 1
 texture = ExtResource("1_688p1")
 centered = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1081711554]
-position = Vector2(319.75, 317)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=590908855]
+position = Vector2(320, 321)
 shape = SubResource("RectangleShape2D_6c05y")

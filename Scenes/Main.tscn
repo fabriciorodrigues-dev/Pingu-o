@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://btv22baclgi46"]
 
-[ext_resource type="PackedScene" uid="uid://b7i55htdl8ufw" path="res://Scenes/Background.tscn" id="1_r150o"]
+[ext_resource type="PackedScene" uid="uid://b7i55htdl8ufw" path="res://Scenes/background.tscn" id="1_r150o"]
 [ext_resource type="PackedScene" uid="uid://buk78pamkry6y" path="res://Scenes/ground.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://fbcuxou8bjx5" path="res://Scenes/player.tscn" id="3_8gbba"]
 
@@ -8,8 +8,8 @@
 
 [node name="Node2D" parent="." unique_id=1324586899 instance=ExtResource("1_r150o")]
 
-[node name="Ground" parent="." unique_id=1825468230 instance=ExtResource("2_bo1nx")]
+[node name="ground" parent="." unique_id=292555449 instance=ExtResource("2_bo1nx")]
 
 [node name="CharacterBody2D" parent="." unique_id=612102435 instance=ExtResource("3_8gbba")]
-position = Vector2(73, 269)
+position = Vector2(82, 260)
 scale = Vector2(2, 2)
