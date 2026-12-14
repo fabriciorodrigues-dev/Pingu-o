@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://crdig8qa312ik"]
+
+[ext_resource type="Texture2D" uid="uid://dxh1phyaski30" path="res://Assets/Obstacles/sky_obstacle.png" id="1_b40kb"]
+
+[node name="bird_obstacle" type="Area2D" unique_id=372883182]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=270877202]
+texture_filter = 1
+texture = ExtResource("1_b40kb")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1233034440]
+polygon = PackedVector2Array(-10, -4, -4, -3, 0, -6, 6, -9, 13, -8, 17, -6, 12, -2, 18, 2, 12, 5, 13, 13, 1, 6, -9, 5, -16, 3)

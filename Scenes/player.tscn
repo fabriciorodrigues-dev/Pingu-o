@@ -2,6 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bovvt4fn0pqur" path="res://Scenes/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://540s3x7yxm03" path="res://Assets/Character/running-sprite.png" id="1_v0iea"]
+[ext_resource type="Texture2D" uid="uid://cgmogl0kt8jhs" path="res://Assets/Character/ducking-sprite.png" id="2_6t5aa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgqql"]
+atlas = ExtResource("2_6t5aa")
+region = Rect2(200, 0, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cvnsp"]
 atlas = ExtResource("1_v0iea")
@@ -15,6 +20,14 @@ region = Rect2(100, 0, 100, 100)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_vgqql")
+}],
+"loop": 1,
+"name": &"agachado",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_cvnsp")
 }, {
 "duration": 1.0,
@@ -26,8 +39,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_13qdw"]
-radius = 8.0
-height = 28.0
+radius = 6.0
+height = 24.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=612102435]
 script = ExtResource("1_cvnsp")
@@ -37,8 +50,6 @@ texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_xrivr")
 animation = &"runnin"
 autoplay = "runnin"
-frame = 1
-frame_progress = 0.2546874
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=286009380]
 position = Vector2(-1, -5)
