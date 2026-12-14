@@ -13,7 +13,7 @@ centered = false
 
 [node name="MountainsLayer1" type="Parallax2D" parent="." unique_id=1228512879]
 repeat_size = Vector2(640, 0)
-autoscroll = Vector2(-100, 0)
+autoscroll = Vector2(-150, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="MountainsLayer1" unique_id=754255822]
 texture_filter = 1
@@ -22,7 +22,7 @@ centered = false
 
 [node name="MounstainsLayer2" type="Parallax2D" parent="." unique_id=778262623]
 repeat_size = Vector2(640, 0)
-autoscroll = Vector2(-150, 0)
+autoscroll = Vector2(-200, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="MounstainsLayer2" unique_id=1283547840]
 texture_filter = 1

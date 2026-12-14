@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b7i55htdl8ufw" path="res://Scenes/background.tscn" id="1_r150o"]
 [ext_resource type="PackedScene" uid="uid://buk78pamkry6y" path="res://Scenes/ground.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://fbcuxou8bjx5" path="res://Scenes/player.tscn" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://ctxwyro73x8sf" path="res://Scenes/ice_obstacle.tscn" id="4_jjvhh"]
 
 [node name="Main" type="Node" unique_id=1998197760]
 
@@ -11,5 +12,9 @@
 [node name="ground" parent="." unique_id=292555449 instance=ExtResource("2_bo1nx")]
 
 [node name="CharacterBody2D" parent="." unique_id=612102435 instance=ExtResource("3_8gbba")]
-position = Vector2(82, 260)
+position = Vector2(79, 262)
 scale = Vector2(2, 2)
+
+[node name="Ice_obstacle" parent="." unique_id=1766048576 instance=ExtResource("4_jjvhh")]
+position = Vector2(700, 241)
+scale = Vector2(2.4, 2.4)

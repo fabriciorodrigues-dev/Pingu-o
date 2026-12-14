@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const GRAVITY : int = 4200      # Força que empurra o player pra baixo
+const GRAVITY : int = 3985      # Força que empurra o player pra baixo
 const JUMP_SPEED : int =  -1225 # Força que empurra o player pra cima quando aperta espaço
 
 # Função que aplica as forças acima no objeto Player

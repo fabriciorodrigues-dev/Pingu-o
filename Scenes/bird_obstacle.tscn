@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://crdig8qa312ik"]
 
 [ext_resource type="Texture2D" uid="uid://dxh1phyaski30" path="res://Assets/Obstacles/sky_obstacle.png" id="1_b40kb"]
+[ext_resource type="Script" uid="uid://cacrftt1kn86l" path="res://Scripts/obstacle.gd" id="1_pl3ha"]
 
 [node name="bird_obstacle" type="Area2D" unique_id=372883182]
+script = ExtResource("1_pl3ha")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=270877202]
 texture_filter = 1
