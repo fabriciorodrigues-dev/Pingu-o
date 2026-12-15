@@ -4,9 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://dl6x2qovtiug5" path="res://Assets/Background/BackgroundLayer_2.png" id="2_laxsj"]
 [ext_resource type="Texture2D" uid="uid://c26hfh1tkqvsr" path="res://Assets/Background/BackgroundLayer_1.png" id="3_etw40"]
 
-[node name="Node2D" type="Node2D" unique_id=1324586899]
+[node name="Background" type="Node2D" unique_id=1324586899]
 
-[node name="Sky" type="Sprite2D" parent="." unique_id=338303884]
+[node name="Sky_Background" type="Sprite2D" parent="." unique_id=338303884]
 texture_filter = 1
 texture = ExtResource("1_lf6h2")
 centered = false

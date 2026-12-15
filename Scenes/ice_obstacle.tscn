@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cacrftt1kn86l" path="res://Scripts/obstacle.gd" id="1_yyj1s"]
 
 [node name="Ice_obstacle" type="Area2D" unique_id=1766048576]
+scale = Vector2(2.4, 2.4)
 script = ExtResource("1_yyj1s")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1635393893]

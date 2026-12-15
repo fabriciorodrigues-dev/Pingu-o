@@ -4,10 +4,11 @@
 [ext_resource type="PackedScene" uid="uid://buk78pamkry6y" path="res://Scenes/ground.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://fbcuxou8bjx5" path="res://Scenes/player.tscn" id="3_8gbba"]
 [ext_resource type="PackedScene" uid="uid://ctxwyro73x8sf" path="res://Scenes/ice_obstacle.tscn" id="4_jjvhh"]
+[ext_resource type="Script" uid="uid://cdnijhue7xoy5" path="res://Scripts/ground_obstacle_spawner.gd" id="5_kry3j"]
 
 [node name="Main" type="Node" unique_id=1998197760]
 
-[node name="Node2D" parent="." unique_id=1324586899 instance=ExtResource("1_r150o")]
+[node name="Background" parent="." unique_id=1324586899 instance=ExtResource("1_r150o")]
 
 [node name="ground" parent="." unique_id=292555449 instance=ExtResource("2_bo1nx")]
 
@@ -15,6 +16,13 @@
 position = Vector2(79, 262)
 scale = Vector2(2, 2)
 
-[node name="Ice_obstacle" parent="." unique_id=1766048576 instance=ExtResource("4_jjvhh")]
+[node name="GroundObstacleSpawner" type="Node2D" parent="." unique_id=371182019]
+script = ExtResource("5_kry3j")
+ice_scene = ExtResource("4_jjvhh")
+
+[node name="SpawnTimer" type="Timer" parent="GroundObstacleSpawner" unique_id=620273772]
+wait_time = 2.0
+one_shot = true
+
+[node name="SpawnPoint" type="Marker2D" parent="GroundObstacleSpawner" unique_id=1024267207]
 position = Vector2(700, 241)
-scale = Vector2(2.4, 2.4)
